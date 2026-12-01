@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopNow - Belanja Online</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <!-- Header utama -->
+    <header class="header">
+        <div class="logo">
+            <div class="logo-box">
+                <span></span>
+            </div>
+            <div class="logo-text">
+                <h2>ShopNow</h2>
+                <p>Belanja Mudah, Hidup Lebih Baik</p>
+            </div>
+        </div>
+
+        <div class="search-box">
+            <span>⌕</span>
+            <input type="text" placeholder="Cari produk, merek, atau kategori...">
+        </div>
+
+        <div class="header-menu">
+            <a href="#akun"><span>♙</span><small>Masuk<br>Daftar</small></a>
+            <a href="#wishlist"><span>♡</span><small>Wishlist</small></a>
+            <a href="#keranjang"><span>🛒</span><small>Keranjang</small></a>
+        </div>
+    </header>
+
+    <!-- Navigasi -->
+    <nav class="navbar">
+        <div class="menu-icon">☰</div>
+        <a href="#">Beranda</a>
+
+        <div class="dropdown">
+            <a href="#kategori">Kategori⌄</a>
+        </div>
+
+        <a href="#promo">Promo</a>
+        <a href="#tentang">Tentang Kami</a>
+        <a href="#bantuan">Bantuan</a>
+    </nav>
+
+    <!-- Isi halaman -->
+    <main class="container">
+
+        <!-- Sidebar filter -->
+        <aside class="sidebar" id="kategori">
+            <section class="filter-section">
+                <h4>Kategori</h4>
+
+                <a href="#produk" class="category active">
+                    <span class="category-icon">▦</span> Semua Produk <span>›</span>
+                </a>
+                <a href="#produk" class="category">
+                    <span class="category-icon">▦</span> Fashion <span>›</span>
+                </a>
+                <a href="#produk" class="category">
+                    <span class="category-icon">▦</span> Elektronik <span>›</span>
+                </a>
+                <a href="#produk" class="category">
+                    <span class="category-icon">▦</span> Rumah & Dapur <span>›</span>
+                </a>
+                <a href="#produk" class="category">
+                    <span class="category-icon">▦</span> Kecantikan <span>›</span>
+                </a>
+                <a href="#produk" class="category">
+                    <span class="category-icon">▦</span> Olahraga <span>›</span>
+                </a>
+                <a href="#produk" class="category">
+                    <span class="category-icon">▦</span> Mainan <span>›</span>
+                </a>
+                <a href="#produk" class="category">
+                    <span class="category-icon">▦</span> Buku & Alat Tulis <span>›</span>
+                </a>
+            </section>
+
+            <section class="filter-section">
+                <h4>Harga</h4>
+                <div class="range-line">
+                    <span></span>
+                </div>
+                <div class="price-input">
+                    <input type="text" value="Rp 0" aria-label="Harga minimum">
+                    <input type="text" value="Rp 1.000.000" aria-label="Harga maksimum">
+                </div>
+            </section>
+
+            <section class="filter-section">
+                <h4>Merek</h4>
+                <label><input type="checkbox"> Nike</label>
+                <label><input type="checkbox"> Adidas</label>
+                <label><input type="checkbox"> Samsung</label>
+                <label><input type="checkbox"> Xiaomi</label>
+                <label><input type="checkbox"> Wardah</label>
+                <a href="#merek" class="more-link">Lihat lebih banyak⌄</a>
+            </section>
+
+            <section class="filter-section">
+                <h4>Rating</h4>
+                <label><input type="checkbox"> <span class="stars">★★★★★</span> 4 ke atas</label>
+                <label><input type="checkbox"> <span class="stars">★★★★☆</span> 3 ke atas</label>
+                <label><input type="checkbox"> <span class="stars">★★★☆☆</span> 2 ke atas</label>
+                <label><input type="checkbox"> <span class="stars">★★☆☆☆</span> 1 ke atas</label>
+            </section>
+        </aside>
+
+        <!-- Bagian produk -->
+        <div class="main-content">
+
+            <!-- Banner -->
+            <section class="banner" id="promo">
+                <div class="banner-image">
+                    <div class="mountain">
+                        <span></span>
+                    </div>
+                </div>
+
+                <div class="banner-text">
+                    <h2>Koleksi Terbaru</h2>
+                    <p>Dapatkan produk pilihan dengan harga terbaik<br>
+                    hanya di ShopNow!</p>
+                    <a href="#produk" class="shop-button">
+                        Belanja Sekarang <span>→</span>
+                    </a>
+                    <div class="dots">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Judul dan pengurutan -->
+            <section class="product-heading" id="produk">
+                <div>
+                    <h3>Semua Produk</h3>
+                    <p>Menampilkan 1–12 dari 120 produk</p>
+                </div>
+
+                <div class="product-controls">
+                    <label for="sort">Urutkan:</label>
+                    <select id="sort">
+                        <option>Terbaru</option>
+                        <option>Harga Terendah</option>
+                        <option>Harga Tertinggi</option>
+                        <option>Paling Populer</option>
+                    </select>
+                    <button class="view-button" aria-label="Tampilan grid">▦</button>
+                    <button class="view-button" aria-label="Tampilan daftar">☰</button>
+                </div>
+            </section>
+
+            <!-- Daftar produk -->
+            <section class="product-grid">
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <span class="discount">-20%</span>
+                        <button class="wishlist" aria-label="Tambah ke wishlist">♡</button>
+                        <div class="mountain"><span></span></div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Jaket Hoodie</h4>
+                        <p class="price">Rp 159.000 <del>Rp 199.000</del></p>
+                        <p class="rating">★★★★★ <small>(45)</small></p>
+                        <button class="cart-button">🛒 Tambah ke Keranjang</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <span class="discount">-15%</span>
+                        <button class="wishlist" aria-label="Tambah ke wishlist">♡</button>
+                        <div class="mountain"><span></span></div>
+                    </div>
+                    <div class="product-info">
+                        <h4>T-shirt Oversize</h4>
+                        <p class="price">Rp 89.000 <del>Rp 105.000</del></p>
+                        <p class="rating">★★★★★ <small>(32)</small></p>
+                        <button class="cart-button">🛒 Tambah ke Keranjang</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <button class="wishlist" aria-label="Tambah ke wishlist">♡</button>
+                        <div class="mountain"><span></span></div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Sneakers Casual</h4>
+                        <p class="price">Rp 249.000</p>
+                        <p class="rating">★★★★★ <small>(28)</small></p>
+                        <button class="cart-button">🛒 Tambah ke Keranjang</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <span class="discount">-10%</span>
+                        <button class="wishlist" aria-label="Tambah ke wishlist">♡</button>
+                        <div class="mountain"><span></span></div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Tas Ransel</h4>
+                        <p class="price">Rp 179.000 <del>Rp 199.000</del></p>
+                        <p class="rating">★★★★★ <small>(16)</small></p>
+                        <button class="cart-button">🛒 Tambah ke Keranjang</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <button class="wishlist" aria-label="Tambah ke wishlist">♡</button>
+                        <div class="mountain"><span></span></div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Jaket Hangat</h4>
+                        <p class="price">Rp 299.000</p>
+                        <p class="rating">★★★★★ <small>(12)</small></p>
+                        <button class="cart-button">🛒 Tambah ke Keranjang</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <button class="wishlist" aria-label="Tambah ke wishlist">♡</button>
+                        <div class="mountain"><span></span></div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Celana Jeans</h4>
+                        <p class="price">Rp 139.000</p>
+                        <p class="rating">★★★★★ <small>(20)</small></p>
+                        <button class="cart-button">🛒 Tambah ke Keranjang</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <button class="wishlist" aria-label="Tambah ke wishlist">♡</button>
+                        <div class="mountain"><span></span></div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Topi Baseball</h4>
+                        <p class="price">Rp 69.000</p>
+                        <p class="rating">★★★★★ <small>(8)</small></p>
+                        <button class="cart-button">🛒 Tambah ke Keranjang</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <button class="wishlist" aria-label="Tambah ke wishlist">♡</button>
+                        <div class="mountain"><span></span></div>
+                    </div>
+                    <div class="product-info">
+                        <h4>Skincare Set</h4>
+                        <p class="price">Rp 129.000</p>
+                        <p class="rating">★★★★★ <small>(14)</small></p>
+                        <button class="cart-button">🛒 Tambah ke Keranjang</button>
+                    </div>
+                </article>
+
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 ShopNow. Belanja mudah, hidup lebih baik.</p>
+    </footer>
+
+</body>
+</html>
